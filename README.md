@@ -1,6 +1,7 @@
 # 🛡️ Nexus Enterprise  - Business Manager
 
 **Nexus Enterprise ** is a modern **Single Page Application (SPA)** designed to streamline business relationship management. It allows users to track and organize interactions between **Clients, Workers, and Suppliers** within a single, high-performance interface.
+Live Demo - https://aditipathak123.github.io/Nexus-Enterprise/
 
 ---
 
